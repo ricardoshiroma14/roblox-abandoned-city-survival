@@ -6,6 +6,7 @@ A Roblox survival game set in an abandoned city.
 
 - `MISSION_CONTROL.md` - Project status, roadmap, and release planning
 - `ARCHITECTURE_DECISIONS.md` - Key architectural decisions and compliance rules
+- `PRD.md` - Product requirements and feature scope
 - `src/` - Game source code
   - `MainServer_v16.server.lua` - Main server script (v16)
 
